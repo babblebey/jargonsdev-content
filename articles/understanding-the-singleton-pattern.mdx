@@ -1,25 +1,25 @@
 ---
-title: "Understanding the Singleton Pattern"
-description: "Learn what a singleton is, when a shared instance can be useful, and the tradeoffs to consider before using one."
-publishedAt: "2026-11-24"
+title: Understanding the Singleton Pattern
+description: Somethrjhifn
+publishedAt: '2026-11-24'
 author:
-  name: "Demo Author"
-  url: "https://example.com/authors/demo-author"
+  name: Demo Author
+  url: 'https://example.com/authors/demo-author'
 cover:
-  url: "https://ph-files.imgix.net/25395f04-1dac-4a79-be36-e3820b3a506b.png"
-  alt: "A diagram showing multiple components using one shared configuration object"
+  url: 'https://ph-files.imgix.net/25395f04-1dac-4a79-be36-e3820b3a506b.png'
+  alt: A diagram showing multiple components using one shared configuration object
 tags:
-  - "design-patterns"
-  - "javascript"
+  - design-patterns
+  - javascript
 relatedWords:
-  - "singleton"
+  - singleton
+  - tuple
 ---
-
-> **Demo content:** The author and image URLs are placeholders. Replace them before publishing. The publication date is an example, not a record of publication.
+> **Demo content:** The author and image URLs are placeholders. Replace them before publishing. The publication date is an example, not a record of publication.....
 
 Some resources make sense as shared objects. An application might need one configuration reader or one client for a particular service. The Singleton pattern is one way to make that shared instance available throughout an application.
 
-## What is a singleton?
+## What is a singleton????
 
 A [singleton](/browse/singleton) is an object designed to have one instance within a defined scope, with a way for other code to access it. That scope matters: one instance per application process is different from one instance across an entire distributed system.
 
@@ -72,7 +72,6 @@ export function createApiClient(config) {
     },
   };
 }
-```
 
 The application can create one client and pass it to the places that need it. Tests can pass a different configuration without changing shared state.
 
