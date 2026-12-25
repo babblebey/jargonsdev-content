@@ -1,0 +1,22 @@
+---
+title: article title
+description: >-
+  Some resources make sense as shared objects. An application might need one
+  configuration reader or one client for a particular service.
+publishedAt: '2026-12-05'
+author:
+  github: babblebey
+cover:
+  url: >-
+    https://i.ibb.co/w514J6Y/jargonsdev-articles-6c50c455-279e-45a3-a567-0cc7221cf5a1.png
+  alt: were
+tags: []
+relatedWords:
+  - tuple
+---
+Some resources make sense as shared objects. An application might need one configuration reader or one client for a particular service. The Singleton pattern is one way to make that shared instance available throughout an application.
+
+What is a singleton?
+A singleton is an object designed to have one instance within a defined scope, with a way for other code to access it. That scope matters: one instance per application process is different from one instance across an entire distributed system.
+
+A singleton can provide a consistent source of shared state. It does not, by itself, guarantee that the state is safe to change or that multiple servers will share the same instance.
